@@ -1,0 +1,49 @@
+app/layout.tsx(5,8): error TS2613: Module '"C:/Users/dell/OneDrive/Desktop/Prototype/components/layout/Header"' has no default export. Did you mean to use 'import { Header } from "C:/Users/dell/OneDrive/Desktop/Prototype/components/layout/Header"' instead?
+app/layout.tsx(6,8): error TS2613: Module '"C:/Users/dell/OneDrive/Desktop/Prototype/components/layout/Footer"' has no default export. Did you mean to use 'import { Footer } from "C:/Users/dell/OneDrive/Desktop/Prototype/components/layout/Footer"' instead?
+components/3d/NeuralNetworkBackground.tsx(6,25): error TS2307: Cannot find module 'math/random/dist/maath-random.esm' or its corresponding type declarations.
+components/sections/HowWeWork.tsx(5,8): error TS2613: Module '"C:/Users/dell/OneDrive/Desktop/Prototype/components/ui/SectionHeading"' has no default export. Did you mean to use 'import { SectionHeading } from "C:/Users/dell/OneDrive/Desktop/Prototype/components/ui/SectionHeading"' instead?
+components/sections/OurWork.tsx(4,8): error TS2613: Module '"C:/Users/dell/OneDrive/Desktop/Prototype/components/ui/SectionHeading"' has no default export. Did you mean to use 'import { SectionHeading } from "C:/Users/dell/OneDrive/Desktop/Prototype/components/ui/SectionHeading"' instead?
+components/sections/Pricing.tsx(4,8): error TS2613: Module '"C:/Users/dell/OneDrive/Desktop/Prototype/components/ui/SectionHeading"' has no default export. Did you mean to use 'import { SectionHeading } from "C:/Users/dell/OneDrive/Desktop/Prototype/components/ui/SectionHeading"' instead?
+components/sections/WhatWeBuild.tsx(5,8): error TS2613: Module '"C:/Users/dell/OneDrive/Desktop/Prototype/components/ui/GlowingCard"' has no default export. Did you mean to use 'import { GlowingCard } from "C:/Users/dell/OneDrive/Desktop/Prototype/components/ui/GlowingCard"' instead?
+components/sections/WhatWeBuild.tsx(6,8): error TS2613: Module '"C:/Users/dell/OneDrive/Desktop/Prototype/components/ui/SectionHeading"' has no default export. Did you mean to use 'import { SectionHeading } from "C:/Users/dell/OneDrive/Desktop/Prototype/components/ui/SectionHeading"' instead?
+components/sections/WhyBuildAI.tsx(5,8): error TS2613: Module '"C:/Users/dell/OneDrive/Desktop/Prototype/components/ui/SectionHeading"' has no default export. Did you mean to use 'import { SectionHeading } from "C:/Users/dell/OneDrive/Desktop/Prototype/components/ui/SectionHeading"' instead?
+components/ui/AnimatedButton.tsx(22,6): error TS2322: Type '{ children: (false | Element)[]; disabled?: boolean | undefined; form?: string | undefined; formAction?: string | ((formData: FormData) => void | Promise<void>) | undefined; ... 286 more ...; className: string; }' is not assignable to type 'Omit<HTMLMotionProps<"button">, "ref">'.
+  Types of property 'onAnimationStart' are incompatible.
+    Type 'AnimationEventHandler<HTMLButtonElement> | undefined' is not assignable to type '((definition: AnimationDefinition) => void) | undefined'.
+      Type 'AnimationEventHandler<HTMLButtonElement>' is not assignable to type '(definition: AnimationDefinition) => void'.
+        Types of parameters 'event' and 'definition' are incompatible.
+          Type 'AnimationDefinition' is not assignable to type 'AnimationEvent<HTMLButtonElement>'.
+            Type 'string' is not assignable to type 'AnimationEvent<HTMLButtonElement>'.
+components/ui/SectionHeading.tsx(41,17): error TS2322: Type '{ hidden: { opacity: number; y: number; }; show: { opacity: number; y: number; transition: { type: string; stiffness: number; }; }; }' is not assignable to type 'Variants'.
+  Property 'show' is incompatible with index signature.
+    Type '{ opacity: number; y: number; transition: { type: string; stiffness: number; }; }' is not assignable to type 'Variant'.
+      Type '{ opacity: number; y: number; transition: { type: string; stiffness: number; }; }' is not assignable to type 'TargetAndTransition'.
+        Type '{ opacity: number; y: number; transition: { type: string; stiffness: number; }; }' is not assignable to type '{ transition?: Transition<any> | undefined; transitionEnd?: ResolvedValues$1 | undefined; }'.
+          Types of property 'transition' are incompatible.
+            Type '{ type: string; stiffness: number; }' is not assignable to type 'Transition<any> | undefined'.
+              Type '{ type: string; stiffness: number; }' is not assignable to type 'TransitionWithValueOverrides<any>'.
+                Type '{ type: string; stiffness: number; }' is not assignable to type 'ValueAnimationTransition<any>'.
+                  Types of property 'type' are incompatible.
+                    Type 'string' is not assignable to type 'AnimationGeneratorType | undefined'.
+components/ui/SectionHeading.tsx(45,9): error TS2322: Type '{ hidden: { opacity: number; y: number; }; show: { opacity: number; y: number; transition: { type: string; stiffness: number; }; }; }' is not assignable to type 'Variants'.
+  Property 'show' is incompatible with index signature.
+    Type '{ opacity: number; y: number; transition: { type: string; stiffness: number; }; }' is not assignable to type 'Variant'.
+      Type '{ opacity: number; y: number; transition: { type: string; stiffness: number; }; }' is not assignable to type 'TargetAndTransition'.
+        Type '{ opacity: number; y: number; transition: { type: string; stiffness: number; }; }' is not assignable to type '{ transition?: Transition<any> | undefined; transitionEnd?: ResolvedValues$1 | undefined; }'.
+          Types of property 'transition' are incompatible.
+            Type '{ type: string; stiffness: number; }' is not assignable to type 'Transition<any> | undefined'.
+              Type '{ type: string; stiffness: number; }' is not assignable to type 'TransitionWithValueOverrides<any>'.
+                Type '{ type: string; stiffness: number; }' is not assignable to type 'ValueAnimationTransition<any>'.
+                  Types of property 'type' are incompatible.
+                    Type 'string' is not assignable to type 'AnimationGeneratorType | undefined'.
+components/ui/SectionHeading.tsx(51,9): error TS2322: Type '{ hidden: { opacity: number; y: number; }; show: { opacity: number; y: number; transition: { type: string; stiffness: number; }; }; }' is not assignable to type 'Variants'.
+  Property 'show' is incompatible with index signature.
+    Type '{ opacity: number; y: number; transition: { type: string; stiffness: number; }; }' is not assignable to type 'Variant'.
+      Type '{ opacity: number; y: number; transition: { type: string; stiffness: number; }; }' is not assignable to type 'TargetAndTransition'.
+        Type '{ opacity: number; y: number; transition: { type: string; stiffness: number; }; }' is not assignable to type '{ transition?: Transition<any> | undefined; transitionEnd?: ResolvedValues$1 | undefined; }'.
+          Types of property 'transition' are incompatible.
+            Type '{ type: string; stiffness: number; }' is not assignable to type 'Transition<any> | undefined'.
+              Type '{ type: string; stiffness: number; }' is not assignable to type 'TransitionWithValueOverrides<any>'.
+                Type '{ type: string; stiffness: number; }' is not assignable to type 'ValueAnimationTransition<any>'.
+                  Types of property 'type' are incompatible.
+                    Type 'string' is not assignable to type 'AnimationGeneratorType | undefined'.
